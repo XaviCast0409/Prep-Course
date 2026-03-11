@@ -1,0 +1,17 @@
+{
+  "name": "prep",
+  "version": "1.0.0",
+  "description": "Curso introductorio de programación.",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --detectOpenHandles"
+  },
+  "devDependencies": {
+    "jest": "^27.2.0"
+  },
+  "author": "Xavier",
+  "license": "ISC",
+  "jest": {
+    "testURL": "http://localhost/"
+  }
+}

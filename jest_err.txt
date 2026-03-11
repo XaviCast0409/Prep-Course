@@ -1,0 +1,36 @@
+PASS 10-JS-Extra-Homeworks/homework/tests/JSX.test.js
+PASS 02-JS-I/homework/tests/JSI.test.js
+PASS 04-JS-III/homework/tests/JSIII.test.js
+PASS 05-JS-IV/homework/tests/JSIV.test.js
+PASS 07-JS-VI/homework/tests/JSVI.test.js
+PASS 06-JS-V/homework/tests/JSV.test.js
+FAIL 03-JS-II/homework/tests/JSII.test.js
+  ● Test suite failed to run
+
+    Cannot find module 'eslint' from '03-JS-II/homework/homework.js'
+
+    Require stack:
+      03-JS-II/homework/homework.js
+      03-JS-II/homework/tests/JSII.test.js
+
+    [0m [90m 1 |[39m [90m// No cambies los nombres de las funciones.[39m
+     [90m 2 |[39m
+    [31m[1m>[22m[39m[90m 3 |[39m [36mconst[39m { [33mESLint[39m } [33m=[39m require([32m"eslint"[39m)[33m;[39m
+     [90m   |[39m                    [31m[1m^[22m[39m
+     [90m 4 |[39m
+     [90m 5 |[39m [36mfunction[39m obtenerMayor(x[33m,[39m y) {
+     [90m 6 |[39m   [90m// "x" e "y" son números enteros (int).[39m[0m
+
+      at Resolver.resolveModule (node_modules/jest-resolve/build/resolver.js:324:11)
+      at Object.<anonymous> (03-JS-II/homework/homework.js:3:20)
+      at Object.<anonymous> (03-JS-II/homework/tests/JSII.test.js:18:5)
+      at TestScheduler.scheduleTests (node_modules/@jest/core/build/TestScheduler.js:333:13)
+      at runJest (node_modules/@jest/core/build/runJest.js:404:19)
+      at _run10000 (node_modules/@jest/core/build/cli/index.js:320:7)
+      at runCLI (node_modules/@jest/core/build/cli/index.js:173:3)
+
+Test Suites: 1 failed, 6 passed, 7 total
+Tests:       93 passed, 93 total
+Snapshots:   0 total
+Time:        0.654 s, estimated 1 s
+Ran all test suites.
